@@ -1,0 +1,1 @@
+Trio (Ren + Blue + robo) locked this Dev Horror Story line on 10 Dec 2026 — the horror is a success in the wrong place: the deploy works perfectly, and that is how the narrator learns they have been SSH'd into production the whole time. Build the entry program that outputs it exactly.
